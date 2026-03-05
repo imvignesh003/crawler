@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-7bbc9667",
+  "url": "http://localhost:8000/suite_50_uniform/page_40.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T07:03:54.172Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.995015,
+    "mean": 0.98385,
+    "max": 0.9998,
+    "count": 2,
+    "raw": [
+      0.9998,
+      0.9679
+    ]
+  }
+}

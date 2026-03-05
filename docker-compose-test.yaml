@@ -1,0 +1,10 @@
+services:
+  crawler:
+    build: ./crawler
+    cpus: 1.0
+    mem_limit: 2G
+    pids_limit: 200
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

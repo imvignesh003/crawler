@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-825c0621",
+  "url": "http://localhost:8000/suite_25_front-loaded/page_24.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T14:01:57.517Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.983655,
+    "mean": 0.97865,
+    "max": 0.9858,
+    "count": 2,
+    "raw": [
+      0.9858,
+      0.9715
+    ]
+  }
+}

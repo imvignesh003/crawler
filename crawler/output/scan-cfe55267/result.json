@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-cfe55267",
+  "url": "http://localhost:8000/suite_40_front-loaded/page_31.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T04:53:21.517Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.98479,
+    "mean": 0.9843,
+    "max": 0.985,
+    "count": 2,
+    "raw": [
+      0.9836,
+      0.985
+    ]
+  }
+}

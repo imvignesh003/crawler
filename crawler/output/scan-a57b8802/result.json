@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-a57b8802",
+  "url": "http://localhost:8000/suite_45_periodic/page_24.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T06:40:40.475Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9854949999999999,
+    "mean": 0.97895,
+    "max": 0.9883,
+    "count": 2,
+    "raw": [
+      0.9883,
+      0.9696
+    ]
+  }
+}

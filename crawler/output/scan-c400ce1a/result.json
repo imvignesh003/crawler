@@ -1,0 +1,24 @@
+{
+  "scanId": "scan-c400ce1a",
+  "url": "http://localhost:8000/suite_35_front-loaded/page_2.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T03:49:03.740Z",
+  "links": [
+    "http://localhost:8000/suite_35_front-loaded/page_9.html",
+    "http://localhost:8000/suite_35_front-loaded/page_10.html",
+    "http://localhost:8000/suite_35_front-loaded/page_11.html",
+    "http://localhost:8000/suite_35_front-loaded/page_12.html"
+  ],
+  "securityStats": {
+    "score": 0.8387100000000001,
+    "mean": 0.4934,
+    "max": 0.9867,
+    "count": 2,
+    "raw": [
+      0.9867,
+      0.0001
+    ]
+  }
+}

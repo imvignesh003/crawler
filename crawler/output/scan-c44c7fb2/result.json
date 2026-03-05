@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-c44c7fb2",
+  "url": "http://localhost:8000/suite_35_front-loaded/page_31.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T03:54:45.001Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.986615,
+    "mean": 0.98525,
+    "max": 0.9872,
+    "count": 2,
+    "raw": [
+      0.9872,
+      0.9833
+    ]
+  }
+}

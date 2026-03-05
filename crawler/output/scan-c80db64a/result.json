@@ -1,0 +1,21 @@
+{
+  "scanId": "scan-c80db64a",
+  "url": "http://localhost:8000/suite_50_back-loaded/page_12.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T07:11:58.481Z",
+  "links": [
+    "http://localhost:8000/suite_50_back-loaded/page_49.html"
+  ],
+  "securityStats": {
+    "score": 0.84687,
+    "mean": 0.4982,
+    "max": 0.9963,
+    "count": 2,
+    "raw": [
+      0.9963,
+      0.0001
+    ]
+  }
+}

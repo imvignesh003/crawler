@@ -1,0 +1,24 @@
+{
+  "scanId": "scan-6c1f4f1d",
+  "url": "http://localhost:8000/suite_45_uniform/page_3.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T06:06:46.970Z",
+  "links": [
+    "http://localhost:8000/suite_45_uniform/page_13.html",
+    "http://localhost:8000/suite_45_uniform/page_14.html",
+    "http://localhost:8000/suite_45_uniform/page_15.html",
+    "http://localhost:8000/suite_45_uniform/page_16.html"
+  ],
+  "securityStats": {
+    "score": 0.992215,
+    "mean": 0.99015,
+    "max": 0.9931,
+    "count": 2,
+    "raw": [
+      0.9872,
+      0.9931
+    ]
+  }
+}

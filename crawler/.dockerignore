@@ -1,0 +1,13 @@
+node_modules
+npm-debug.log
+output
+domain_data.json
+bench_suite
+test_suite
+mixed_suite
+malicious_suite
+*.md
+.git
+.gitignore
+podman-*
+docker-*

@@ -1,0 +1,21 @@
+{
+  "scanId": "scan-4c51bde1",
+  "url": "https://example.com",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T06:43:52.984Z",
+  "links": [
+    "https://iana.org/domains/example"
+  ],
+  "securityStats": {
+    "score": 0.00009999999999999999,
+    "mean": 0.0001,
+    "max": 0.0001,
+    "count": 2,
+    "raw": [
+      0.0001,
+      0.0001
+    ]
+  }
+}

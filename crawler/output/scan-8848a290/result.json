@@ -1,0 +1,20 @@
+{
+  "scanId": "scan-8848a290",
+  "url": "http://localhost:8000/suite_1_burst/page_9.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T07:09:01.332Z",
+  "links": [
+    "http://localhost:8000/suite_1_burst/page_37.html",
+    "http://localhost:8000/suite_1_burst/page_38.html",
+    "http://localhost:8000/suite_1_burst/page_39.html",
+    "http://localhost:8000/suite_1_burst/page_40.html"
+  ],
+  "securityStats": {
+    "score": 0,
+    "mean": 0,
+    "max": 0,
+    "count": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-eccf10bb",
+  "url": "http://localhost:8000/suite_50_middle-loaded/page_24.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T07:10:46.022Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.98661,
+    "mean": 0.9863999999999999,
+    "max": 0.9867,
+    "count": 2,
+    "raw": [
+      0.9861,
+      0.9867
+    ]
+  }
+}

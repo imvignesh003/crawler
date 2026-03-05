@@ -1,0 +1,21 @@
+{
+  "scanId": "scan-98828534",
+  "url": "http://localhost:8000/suite_40_periodic/page_12.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T05:38:36.178Z",
+  "links": [
+    "http://localhost:8000/suite_40_periodic/page_49.html"
+  ],
+  "securityStats": {
+    "score": 0.992745,
+    "mean": 0.9760500000000001,
+    "max": 0.9999,
+    "count": 2,
+    "raw": [
+      0.9999,
+      0.9522
+    ]
+  }
+}

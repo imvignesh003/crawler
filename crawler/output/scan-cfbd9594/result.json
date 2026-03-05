@@ -1,0 +1,15 @@
+{
+  "scanId": "scan-cfbd9594",
+  "url": "http://localhost:8000/suite_25_burst/page_29.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T05:34:22.111Z",
+  "links": [],
+  "securityStats": {
+    "score": 0,
+    "mean": 0,
+    "max": 0,
+    "count": 0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scanId": "scan-dd016c4d",
+  "url": "http://localhost:8000/suite_20_back-loaded/page_12.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T09:31:13.415Z",
+  "links": [
+    "http://localhost:8000/suite_20_back-loaded/page_49.html"
+  ],
+  "securityStats": {
+    "score": 0.00019999999999999998,
+    "mean": 0.0002,
+    "max": 0.0002,
+    "count": 1,
+    "raw": [
+      0.0002
+    ]
+  }
+}

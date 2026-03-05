@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-ddd58098",
+  "url": "http://localhost:8000/suite_20_burst/page_15.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T09:33:48.889Z",
+  "links": [],
+  "securityStats": {
+    "score": 0,
+    "mean": 0,
+    "max": 0,
+    "count": 1,
+    "raw": [
+      0
+    ]
+  }
+}

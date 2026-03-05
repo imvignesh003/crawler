@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-0caa3283",
+  "url": "http://localhost:8000/suite_45_periodic/page_28.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T06:41:24.747Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.84831,
+    "mean": 0.5009,
+    "max": 0.9972,
+    "count": 2,
+    "raw": [
+      0.9972,
+      0.0046
+    ]
+  }
+}

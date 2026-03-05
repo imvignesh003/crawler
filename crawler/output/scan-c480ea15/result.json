@@ -1,0 +1,23 @@
+{
+  "scanId": "scan-c480ea15",
+  "url": "http://localhost:8000/suite_45_periodic/page_0.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (99.7%)",
+  "timestamp": "2026-02-27T10:08:08.915Z",
+  "links": [
+    "http://localhost:8000/suite_45_periodic/page_1.html",
+    "http://localhost:8000/suite_45_periodic/page_2.html",
+    "http://localhost:8000/suite_45_periodic/page_3.html",
+    "http://localhost:8000/suite_45_periodic/page_4.html"
+  ],
+  "securityStats": {
+    "score": 0.9972,
+    "mean": 0.9972,
+    "max": 0.9972,
+    "count": 1,
+    "raw": [
+      0.9972
+    ]
+  }
+}

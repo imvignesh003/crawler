@@ -1,0 +1,21 @@
+{
+  "name": "browser-malware-detector",
+  "version": "2.0.0",
+  "description": "Real-time browser malware detection using Chrome Tracing",
+  "type": "module",
+  "scripts": {
+    "start": "node run.js",
+    "train": "MODE=train node run.js",
+    "detect": "MODE=detect node run.js",
+    "test": "node test.js",
+    "analyzer": "node analyzer.js",
+    "detector": "node detector.js"
+  },
+  "keywords": ["malware", "detection", "chrome", "tracing", "security"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": { 
+    "puppeteer": "^22.0.0",
+    "amqplib": "^0.10.3"
+  }
+}

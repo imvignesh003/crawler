@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-aff7bbf0",
+  "url": "http://localhost:8000/suite_45_burst/page_37.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T06:26:44.343Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.7173,
+    "mean": 0.7173,
+    "max": 0.7173,
+    "count": 1,
+    "raw": [
+      0.7173
+    ]
+  }
+}

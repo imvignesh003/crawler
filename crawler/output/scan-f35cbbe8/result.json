@@ -1,0 +1,21 @@
+{
+  "scanId": "scan-f35cbbe8",
+  "url": "http://localhost:8000/suite_50_periodic/page_12.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T07:18:21.656Z",
+  "links": [
+    "http://localhost:8000/suite_50_periodic/page_49.html"
+  ],
+  "securityStats": {
+    "score": 0.9959399999999999,
+    "mean": 0.9867,
+    "max": 0.9999,
+    "count": 2,
+    "raw": [
+      0.9999,
+      0.9735
+    ]
+  }
+}

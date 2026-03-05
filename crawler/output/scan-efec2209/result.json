@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-efec2209",
+  "url": "http://localhost:8000/suite_30_periodic/page_21.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T03:43:01.741Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.8477950000000001,
+    "mean": 0.50035,
+    "max": 0.9967,
+    "count": 2,
+    "raw": [
+      0.9967,
+      0.004
+    ]
+  }
+}

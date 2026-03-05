@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-e5c862ca",
+  "url": "http://localhost:8000/suite_10_middle-loaded/page_22.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T11:48:35.768Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.8473799999999999,
+    "mean": 0.4985,
+    "max": 0.9969,
+    "count": 2,
+    "raw": [
+      0.9969,
+      0.0001
+    ]
+  }
+}

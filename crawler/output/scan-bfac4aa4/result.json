@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-bfac4aa4",
+  "url": "http://localhost:8000/suite_5_middle-loaded/page_22.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (99.9%)",
+  "timestamp": "2026-02-27T10:59:59.926Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9986999999999999,
+    "mean": 0.9987,
+    "max": 0.9987,
+    "count": 1,
+    "raw": [
+      0.9987
+    ]
+  }
+}

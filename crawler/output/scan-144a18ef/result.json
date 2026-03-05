@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-144a18ef",
+  "url": "http://localhost:8000/suite_45_back-loaded/page_19.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (72.0%)",
+  "timestamp": "2026-02-27T10:03:47.312Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.7197,
+    "mean": 0.7197,
+    "max": 0.7197,
+    "count": 1,
+    "raw": [
+      0.7197
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "scanId": "scan-ca860fbb",
+  "url": "http://localhost:8000/suite_15_uniform/page_2.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T12:22:33.770Z",
+  "links": [
+    "http://localhost:8000/suite_15_uniform/page_9.html",
+    "http://localhost:8000/suite_15_uniform/page_10.html",
+    "http://localhost:8000/suite_15_uniform/page_11.html",
+    "http://localhost:8000/suite_15_uniform/page_12.html"
+  ],
+  "securityStats": {
+    "score": 0.00009999999999999999,
+    "mean": 0.0001,
+    "max": 0.0001,
+    "count": 2,
+    "raw": [
+      0.0001,
+      0.0001
+    ]
+  }
+}

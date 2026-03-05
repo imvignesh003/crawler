@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-13519bbc",
+  "url": "http://localhost:8000/suite_25_burst/page_28.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (95.6%)",
+  "timestamp": "2026-02-27T09:40:55.802Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.956,
+    "mean": 0.956,
+    "max": 0.956,
+    "count": 1,
+    "raw": [
+      0.956
+    ]
+  }
+}

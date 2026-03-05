@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-af12057b",
+  "url": "http://localhost:8000/suite_45_back-loaded/page_14.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T05:58:55.240Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.8497649999999999,
+    "mean": 0.50155,
+    "max": 0.999,
+    "count": 2,
+    "raw": [
+      0.999,
+      0.0041
+    ]
+  }
+}

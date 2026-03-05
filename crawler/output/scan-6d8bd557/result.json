@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-6d8bd557",
+  "url": "http://localhost:8000/suite_30_burst/page_48.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (71.1%)",
+  "timestamp": "2026-02-27T09:48:16.537Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.7114,
+    "mean": 0.7114,
+    "max": 0.7114,
+    "count": 1,
+    "raw": [
+      0.7114
+    ]
+  }
+}

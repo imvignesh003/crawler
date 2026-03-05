@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-7e6ec4ef",
+  "url": "http://localhost:8000/suite_50_burst/page_16.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T06:30:41.736Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.7402,
+    "mean": 0.7402,
+    "max": 0.7402,
+    "count": 1,
+    "raw": [
+      0.7402
+    ]
+  }
+}

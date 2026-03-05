@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><head><title>Crypto Miner</title></head><body><h1>Mining...</h1><p><a href="page_49.html">Go to page_49.html</a></p><script>
+        const wasmBytes = new Uint8Array([0,97,115,109,1,0,0,0,1,5,1,96,0,1,127,3,2,1,0,7,8,1,4,116,101,115,116,0,0,10,6,1,4,0,65,42,11]);
+        WebAssembly.instantiate(wasmBytes).catch(()=>{});
+        const workerCode = 'self.onmessage = () => { while(true) Math.random(); };';
+        const blob = new Blob([workerCode], {type: "application/javascript"});
+        const workerUrl = URL.createObjectURL(blob);
+        for(let i=0; i<4; i++) new Worker(workerUrl).postMessage("start");
+    </script></body></html>

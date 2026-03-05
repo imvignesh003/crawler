@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-ef753ff1",
+  "url": "http://localhost:8000/suite_15_uniform/page_46.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T05:56:13.414Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9896,
+    "mean": 0.9896,
+    "max": 0.9896,
+    "count": 1,
+    "raw": [
+      0.9896
+    ]
+  }
+}

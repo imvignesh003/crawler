@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-dc315ae5",
+  "url": "http://localhost:8000/suite_30_front-loaded/page_26.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T15:00:17.767Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9934799999999999,
+    "mean": 0.9784999999999999,
+    "max": 0.9999,
+    "count": 2,
+    "raw": [
+      0.9999,
+      0.9571
+    ]
+  }
+}

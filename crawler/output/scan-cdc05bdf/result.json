@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-cdc05bdf",
+  "url": "http://localhost:8000/suite_20_uniform/page_34.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T13:25:32.060Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9886299999999999,
+    "mean": 0.9873000000000001,
+    "max": 0.9892,
+    "count": 2,
+    "raw": [
+      0.9854,
+      0.9892
+    ]
+  }
+}

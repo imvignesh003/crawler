@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-21b38da3",
+  "url": "http://localhost:8000/suite_20_back-loaded/page_35.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T13:15:57.766Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.8525299999999999,
+    "mean": 0.5089,
+    "max": 0.9998,
+    "count": 2,
+    "raw": [
+      0.9998,
+      0.018
+    ]
+  }
+}

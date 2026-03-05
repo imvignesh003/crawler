@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-dbcfae5a",
+  "url": "http://localhost:8000/suite_1_middle-loaded/page_14.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T08:46:38.916Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.000185,
+    "mean": 0.00015000000000000001,
+    "max": 0.0002,
+    "count": 2,
+    "raw": [
+      0.0002,
+      0.0001
+    ]
+  }
+}

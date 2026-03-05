@@ -1,0 +1,23 @@
+{
+  "scanId": "scan-2b1b39c0",
+  "url": "http://localhost:8000/suite_5_burst/page_1.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (99.0%)",
+  "timestamp": "2026-02-27T08:56:25.917Z",
+  "links": [
+    "http://localhost:8000/suite_5_burst/page_5.html",
+    "http://localhost:8000/suite_5_burst/page_6.html",
+    "http://localhost:8000/suite_5_burst/page_7.html",
+    "http://localhost:8000/suite_5_burst/page_8.html"
+  ],
+  "securityStats": {
+    "score": 0.9896,
+    "mean": 0.9896,
+    "max": 0.9896,
+    "count": 1,
+    "raw": [
+      0.9896
+    ]
+  }
+}

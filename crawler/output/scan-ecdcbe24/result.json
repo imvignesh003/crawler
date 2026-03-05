@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-ecdcbe24",
+  "url": "http://localhost:8000/suite_25_uniform/page_45.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T06:06:09.088Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.016,
+    "mean": 0.016,
+    "max": 0.016,
+    "count": 1,
+    "raw": [
+      0.016
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "scanId": "scan-1adcdb21",
+  "url": "http://localhost:8000/suite_30_uniform/page_0.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (99.4%)",
+  "timestamp": "2026-02-27T11:29:25.917Z",
+  "links": [
+    "http://localhost:8000/suite_30_uniform/page_1.html",
+    "http://localhost:8000/suite_30_uniform/page_2.html",
+    "http://localhost:8000/suite_30_uniform/page_3.html",
+    "http://localhost:8000/suite_30_uniform/page_4.html"
+  ],
+  "securityStats": {
+    "score": 0.9943,
+    "mean": 0.9943,
+    "max": 0.9943,
+    "count": 1,
+    "raw": [
+      0.9943
+    ]
+  }
+}

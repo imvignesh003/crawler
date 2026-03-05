@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-bd948090",
+  "url": "http://localhost:8000/suite_20_back-loaded/page_39.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (98.4%)",
+  "timestamp": "2026-02-27T11:15:27.149Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9844,
+    "mean": 0.9844,
+    "max": 0.9844,
+    "count": 1,
+    "raw": [
+      0.9844
+    ]
+  }
+}

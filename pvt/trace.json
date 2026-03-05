@@ -1,0 +1,29 @@
+{
+  "buffers": [
+    { "size_kb": 65536, "fill_policy": "RING_BUFFER" }
+  ],
+  "data_sources": [
+    {
+      "config": {
+        "name": "track_event",
+        "track_event_config": {
+          "enabled_categories": [
+            "v8",
+            "v8.execute",
+            "v8.wasm",
+            "renderer.scheduler",
+            "blink",
+            "blink.user_timing",
+            "netlog",
+            "toplevel"
+          ]
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "org.chromium.trace_metadata"
+      }
+    }
+  ]
+}

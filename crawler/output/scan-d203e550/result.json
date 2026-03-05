@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-d203e550",
+  "url": "http://localhost:8000/suite_10_back-loaded/page_40.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (93.7%)",
+  "timestamp": "2026-02-27T09:20:03.414Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9370999999999999,
+    "mean": 0.9371,
+    "max": 0.9371,
+    "count": 1,
+    "raw": [
+      0.9371
+    ]
+  }
+}

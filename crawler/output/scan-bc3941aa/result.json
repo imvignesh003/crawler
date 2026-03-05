@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-bc3941aa",
+  "url": "http://localhost:8000/suite_40_burst/page_14.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T09:59:41.414Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.004,
+    "mean": 0.004,
+    "max": 0.004,
+    "count": 1,
+    "raw": [
+      0.004
+    ]
+  }
+}

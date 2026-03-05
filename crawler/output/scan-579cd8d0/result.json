@@ -1,0 +1,24 @@
+{
+  "scanId": "scan-579cd8d0",
+  "url": "http://localhost:8000/suite_40_periodic/page_7.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T05:37:34.246Z",
+  "links": [
+    "http://localhost:8000/suite_40_periodic/page_29.html",
+    "http://localhost:8000/suite_40_periodic/page_30.html",
+    "http://localhost:8000/suite_40_periodic/page_31.html",
+    "http://localhost:8000/suite_40_periodic/page_32.html"
+  ],
+  "securityStats": {
+    "score": 0.8496849999999999,
+    "mean": 0.50105,
+    "max": 0.9991,
+    "count": 2,
+    "raw": [
+      0.9991,
+      0.003
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-5bebcaeb",
+  "url": "http://localhost:8000/suite_20_front-loaded/page_16.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T13:03:10.265Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.8469549999999999,
+    "mean": 0.49824999999999997,
+    "max": 0.9964,
+    "count": 2,
+    "raw": [
+      0.9964,
+      0.0001
+    ]
+  }
+}

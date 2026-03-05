@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-e1d595db",
+  "url": "http://localhost:8000/suite_25_burst/page_48.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (97.5%)",
+  "timestamp": "2026-02-27T09:41:41.120Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.830695,
+    "mean": 0.49445,
+    "max": 0.9748,
+    "count": 2,
+    "raw": [
+      0.0141,
+      0.9748
+    ]
+  }
+}

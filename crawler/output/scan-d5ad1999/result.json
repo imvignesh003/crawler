@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-d5ad1999",
+  "url": "http://localhost:8000/suite_10_middle-loaded/page_22.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (99.4%)",
+  "timestamp": "2026-02-27T11:06:05.921Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9941,
+    "mean": 0.9941,
+    "max": 0.9941,
+    "count": 1,
+    "raw": [
+      0.9941
+    ]
+  }
+}

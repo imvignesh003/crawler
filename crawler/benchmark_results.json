@@ -1,0 +1,40 @@
+[
+  {
+    "maliciousCount": 1,
+    "domainStats": {
+      "mean": 0,
+      "stdDev": 0,
+      "median": 0,
+      "mode": 0,
+      "mad": 0,
+      "iqr": null,
+      "outliers": {
+        "zScore": [],
+        "mad": [],
+        "iqr": []
+      }
+    },
+    "performance": {
+      "zScore": {
+        "tpr": 0,
+        "fpr": 0,
+        "accuracy": 0.98
+      },
+      "mad": {
+        "tpr": 0,
+        "fpr": 0,
+        "accuracy": 0.98
+      },
+      "iqr": {
+        "tpr": 0,
+        "fpr": 0,
+        "accuracy": 0.98
+      },
+      "consensus": {
+        "tpr": 0,
+        "fpr": 0,
+        "accuracy": 0.98
+      }
+    }
+  }
+]

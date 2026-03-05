@@ -1,0 +1,23 @@
+{
+  "scanId": "scan-6c5b7cb5",
+  "url": "http://localhost:8000/suite_10_periodic/page_0.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (99.8%)",
+  "timestamp": "2026-02-27T09:23:30.416Z",
+  "links": [
+    "http://localhost:8000/suite_10_periodic/page_1.html",
+    "http://localhost:8000/suite_10_periodic/page_2.html",
+    "http://localhost:8000/suite_10_periodic/page_3.html",
+    "http://localhost:8000/suite_10_periodic/page_4.html"
+  ],
+  "securityStats": {
+    "score": 0.9982,
+    "mean": 0.9982,
+    "max": 0.9982,
+    "count": 1,
+    "raw": [
+      0.9982
+    ]
+  }
+}

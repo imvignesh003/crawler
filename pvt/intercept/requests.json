@@ -1,0 +1,115 @@
+[
+  {
+    "scanId": "scan-1769771406532",
+    "requestId": 1,
+    "timestamp": "2026-01-30T11:10:07.413Z",
+    "url": "https://www.wikipedia.org/",
+    "method": "GET",
+    "resourceType": "document",
+    "headers": {
+      "accept-language": "en-US,en;q=0.9",
+      "upgrade-insecure-requests": "1",
+      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\"",
+      "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": "\"Linux\"",
+      "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+    },
+    "postData": null
+  },
+  {
+    "scanId": "scan-1769771406532",
+    "requestId": 2,
+    "timestamp": "2026-01-30T11:10:07.754Z",
+    "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikipedia-logo-v2.png",
+    "method": "GET",
+    "resourceType": "image",
+    "headers": {
+      "sec-ch-ua-platform": "\"Linux\"",
+      "referer": "https://www.wikipedia.org/",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-ch-ua": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\"",
+      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+      "sec-ch-ua-mobile": "?0",
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "cookie": "WMF-Last-Access=30-Jan-2026; WMF-Last-Access-Global=30-Jan-2026; GeoIP=IN:TN:Chennai:13.09:80.27:v4; NetworkProbeLimit=0.001; WMF-Uniq=mrynAh28Z0PH_9fnYZOjZAL4AAAAAFvdb7SlYkpdbgLIWhNkLdYMzk0BE4Vsy2oE"
+    },
+    "postData": null
+  },
+  {
+    "scanId": "scan-1769771406532",
+    "requestId": 3,
+    "timestamp": "2026-01-30T11:10:08.093Z",
+    "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/img/sprite-e49fbf32.svg",
+    "method": "GET",
+    "resourceType": "image",
+    "headers": {
+      "sec-ch-ua-platform": "\"Linux\"",
+      "referer": "https://www.wikipedia.org/",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-ch-ua": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\"",
+      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+      "sec-ch-ua-mobile": "?0",
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "cookie": "WMF-Last-Access=30-Jan-2026; WMF-Last-Access-Global=30-Jan-2026; GeoIP=IN:TN:Chennai:13.09:80.27:v4; NetworkProbeLimit=0.001; WMF-Uniq=mrynAh28Z0PH_9fnYZOjZAL4AAAAAFvdb7SlYkpdbgLIWhNkLdYMzk0BE4Vsy2oE"
+    },
+    "postData": null
+  },
+  {
+    "scanId": "scan-1769771406532",
+    "requestId": 4,
+    "timestamp": "2026-01-30T11:10:08.098Z",
+    "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/js/index-30c5535b23.js",
+    "method": "GET",
+    "resourceType": "script",
+    "headers": {
+      "sec-ch-ua-platform": "\"Linux\"",
+      "referer": "https://www.wikipedia.org/",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-ch-ua": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\"",
+      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+      "sec-ch-ua-mobile": "?0",
+      "accept": "*/*",
+      "cookie": "WMF-Last-Access=30-Jan-2026; WMF-Last-Access-Global=30-Jan-2026; GeoIP=IN:TN:Chennai:13.09:80.27:v4; NetworkProbeLimit=0.001; WMF-Uniq=mrynAh28Z0PH_9fnYZOjZAL4AAEBAFvdNSzvea061_7rea5CTwkNCYBgHjJN6MqM"
+    },
+    "postData": null
+  },
+  {
+    "scanId": "scan-1769771406532",
+    "requestId": 5,
+    "timestamp": "2026-01-30T11:10:08.099Z",
+    "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/js/gt-ie9-507b16b6be.js",
+    "method": "GET",
+    "resourceType": "script",
+    "headers": {
+      "sec-ch-ua-platform": "\"Linux\"",
+      "referer": "https://www.wikipedia.org/",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-ch-ua": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\"",
+      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+      "sec-ch-ua-mobile": "?0",
+      "accept": "*/*",
+      "cookie": "WMF-Last-Access=30-Jan-2026; WMF-Last-Access-Global=30-Jan-2026; GeoIP=IN:TN:Chennai:13.09:80.27:v4; NetworkProbeLimit=0.001; WMF-Uniq=mrynAh28Z0PH_9fnYZOjZAL4AAEBAFvdNSzvea061_7rea5CTwkNCYBgHjJN6MqM"
+    },
+    "postData": null
+  },
+  {
+    "scanId": "scan-1769771406532",
+    "requestId": 6,
+    "timestamp": "2026-01-30T11:10:08.104Z",
+    "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/img/Wikinews-logo_sister.png",
+    "method": "GET",
+    "resourceType": "image",
+    "headers": {
+      "sec-ch-ua-platform": "\"Linux\"",
+      "referer": "https://www.wikipedia.org/",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-ch-ua": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\"",
+      "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+      "sec-ch-ua-mobile": "?0",
+      "accept": "image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8",
+      "cookie": "WMF-Last-Access=30-Jan-2026; WMF-Last-Access-Global=30-Jan-2026; GeoIP=IN:TN:Chennai:13.09:80.27:v4; NetworkProbeLimit=0.001; WMF-Uniq=mrynAh28Z0PH_9fnYZOjZAL4AAEBAFvdNSzvea061_7rea5CTwkNCYBgHjJN6MqM"
+    },
+    "postData": null
+  }
+]

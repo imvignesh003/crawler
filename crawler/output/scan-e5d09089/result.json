@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-e5d09089",
+  "url": "http://localhost:8000/suite_5_middle-loaded/page_25.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T10:52:55.554Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9822899999999999,
+    "mean": 0.9803999999999999,
+    "max": 0.9831,
+    "count": 2,
+    "raw": [
+      0.9831,
+      0.9777
+    ]
+  }
+}

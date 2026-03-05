@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-e913141b",
+  "url": "http://localhost:8000/suite_45_back-loaded/page_33.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T06:02:39.239Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.84755,
+    "mean": 0.4986,
+    "max": 0.9971,
+    "count": 2,
+    "raw": [
+      0.9971,
+      0.0001
+    ]
+  }
+}

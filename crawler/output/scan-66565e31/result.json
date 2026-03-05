@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-66565e31",
+  "url": "http://localhost:8000/suite_50_uniform/page_35.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T06:28:53.798Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9895,
+    "mean": 0.9895,
+    "max": 0.9895,
+    "count": 1,
+    "raw": [
+      0.9895
+    ]
+  }
+}

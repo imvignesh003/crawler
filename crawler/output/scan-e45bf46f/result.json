@@ -1,0 +1,24 @@
+{
+  "scanId": "scan-e45bf46f",
+  "url": "http://localhost:8000/suite_35_burst/page_0.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T06:16:14.913Z",
+  "links": [
+    "http://localhost:8000/suite_35_burst/page_1.html",
+    "http://localhost:8000/suite_35_burst/page_2.html",
+    "http://localhost:8000/suite_35_burst/page_3.html",
+    "http://localhost:8000/suite_35_burst/page_4.html"
+  ],
+  "securityStats": {
+    "score": 0.8784649999999999,
+    "mean": 0.6002500000000001,
+    "max": 0.9977,
+    "count": 2,
+    "raw": [
+      0.2028,
+      0.9977
+    ]
+  }
+}

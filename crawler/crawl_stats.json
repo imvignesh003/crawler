@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "scanId": "scan-97d580b2",
+      "url": "http://localhost:8000/bench_suite/page_0.html",
+      "success": true,
+      "killed": false,
+      "killReason": "",
+      "timestamp": "2026-02-27T04:22:24.731Z",
+      "links": [
+        "http://localhost:8000/bench_suite/page_1.html",
+        "http://localhost:8000/bench_suite/page_2.html",
+        "http://localhost:8000/bench_suite/page_3.html",
+        "http://localhost:8000/bench_suite/page_4.html"
+      ],
+      "securityStats": {
+        "score": 0,
+        "mean": 0,
+        "max": 0,
+        "count": 0
+      }
+    }
+  ],
+  "domainAnalysis": {
+    "mean": 0,
+    "stdDev": 0,
+    "median": 0,
+    "mode": 0,
+    "mad": 0,
+    "iqr": null,
+    "outliers": {
+      "zScore": [],
+      "mad": [],
+      "iqr": []
+    }
+  }
+}

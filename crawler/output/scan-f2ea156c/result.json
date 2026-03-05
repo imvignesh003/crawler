@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-f2ea156c",
+  "url": "http://localhost:8000/suite_35_back-loaded/page_19.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (71.4%)",
+  "timestamp": "2026-02-27T09:51:33.426Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.7137,
+    "mean": 0.7137,
+    "max": 0.7137,
+    "count": 1,
+    "raw": [
+      0.7137
+    ]
+  }
+}

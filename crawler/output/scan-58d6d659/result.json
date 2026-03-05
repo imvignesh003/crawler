@@ -1,0 +1,20 @@
+{
+  "scanId": "scan-58d6d659",
+  "url": "file:///home/vignesh-inc5683/headless/crawler/integrity_test.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T06:47:55.987Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.00008999999999999999,
+    "mean": 0.00006666666666666667,
+    "max": 0.0001,
+    "count": 3,
+    "raw": [
+      0,
+      0.0001,
+      0.0001
+    ]
+  }
+}

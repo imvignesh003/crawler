@@ -1,0 +1,24 @@
+{
+  "scanId": "scan-8bb5561e",
+  "url": "http://localhost:8000/suite_1_periodic/page_0.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T08:56:47.485Z",
+  "links": [
+    "http://localhost:8000/suite_1_periodic/page_1.html",
+    "http://localhost:8000/suite_1_periodic/page_2.html",
+    "http://localhost:8000/suite_1_periodic/page_3.html",
+    "http://localhost:8000/suite_1_periodic/page_4.html"
+  ],
+  "securityStats": {
+    "score": 0.8475,
+    "mean": 0.49960000000000004,
+    "max": 0.9966,
+    "count": 2,
+    "raw": [
+      0.9966,
+      0.0026
+    ]
+  }
+}

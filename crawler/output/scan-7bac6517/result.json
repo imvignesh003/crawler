@@ -1,0 +1,20 @@
+{
+  "scanId": "scan-7bac6517",
+  "url": "http://localhost:8000/suite_1_burst/page_3.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T07:08:56.376Z",
+  "links": [
+    "http://localhost:8000/suite_1_burst/page_13.html",
+    "http://localhost:8000/suite_1_burst/page_14.html",
+    "http://localhost:8000/suite_1_burst/page_15.html",
+    "http://localhost:8000/suite_1_burst/page_16.html"
+  ],
+  "securityStats": {
+    "score": 0,
+    "mean": 0,
+    "max": 0,
+    "count": 0
+  }
+}

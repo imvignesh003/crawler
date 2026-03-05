@@ -1,0 +1,20 @@
+{
+  "scanId": "scan-fdc3916b",
+  "url": "http://localhost:8000/suite_1_front-loaded/page_4.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T07:10:01.117Z",
+  "links": [
+    "http://localhost:8000/suite_1_front-loaded/page_17.html",
+    "http://localhost:8000/suite_1_front-loaded/page_18.html",
+    "http://localhost:8000/suite_1_front-loaded/page_19.html",
+    "http://localhost:8000/suite_1_front-loaded/page_20.html"
+  ],
+  "securityStats": {
+    "score": 0,
+    "mean": 0,
+    "max": 0,
+    "count": 0
+  }
+}

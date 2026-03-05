@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-c28370fe",
+  "url": "http://localhost:8000/suite_20_burst/page_21.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T13:32:41.210Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.99308,
+    "mean": 0.9774,
+    "max": 0.9998,
+    "count": 2,
+    "raw": [
+      0.9998,
+      0.955
+    ]
+  }
+}

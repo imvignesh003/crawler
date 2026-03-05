@@ -1,0 +1,23 @@
+{
+  "scanId": "scan-c70eb450",
+  "url": "http://localhost:8000/suite_30_uniform/page_0.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (99.8%)",
+  "timestamp": "2026-02-27T09:46:29.979Z",
+  "links": [
+    "http://localhost:8000/suite_30_uniform/page_1.html",
+    "http://localhost:8000/suite_30_uniform/page_2.html",
+    "http://localhost:8000/suite_30_uniform/page_3.html",
+    "http://localhost:8000/suite_30_uniform/page_4.html"
+  ],
+  "securityStats": {
+    "score": 0.9978,
+    "mean": 0.9978,
+    "max": 0.9978,
+    "count": 1,
+    "raw": [
+      0.9978
+    ]
+  }
+}

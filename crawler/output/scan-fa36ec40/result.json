@@ -1,0 +1,21 @@
+{
+  "scanId": "scan-fa36ec40",
+  "url": "http://localhost:8000/suite_25_middle-loaded/page_12.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T14:37:54.266Z",
+  "links": [
+    "http://localhost:8000/suite_25_middle-loaded/page_49.html"
+  ],
+  "securityStats": {
+    "score": 0.841405,
+    "mean": 0.49585,
+    "max": 0.9895,
+    "count": 2,
+    "raw": [
+      0.9895,
+      0.0022
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "localhost": {
+    "scanCount": 3443,
+    "malwareCount": 0,
+    "lastMalwareTimestamp": null,
+    "isBanned": false,
+    "banExpiresAt": null
+  },
+  "www.wikipedia.org": {
+    "scanCount": 3,
+    "malwareCount": 0,
+    "lastMalwareTimestamp": null,
+    "isBanned": false,
+    "banExpiresAt": null
+  },
+  "en.wikipedia.org": {
+    "scanCount": 2,
+    "malwareCount": 0,
+    "lastMalwareTimestamp": null,
+    "isBanned": false,
+    "banExpiresAt": null
+  },
+  "ja.wikipedia.org": {
+    "scanCount": 2,
+    "malwareCount": 0,
+    "lastMalwareTimestamp": null,
+    "isBanned": false,
+    "banExpiresAt": null
+  }
+}

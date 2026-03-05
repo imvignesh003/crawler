@@ -1,0 +1,24 @@
+{
+  "scanId": "scan-b5b9c9ff",
+  "url": "http://localhost:8000/suite_30_back-loaded/page_6.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T09:45:04.415Z",
+  "links": [
+    "http://localhost:8000/suite_30_back-loaded/page_25.html",
+    "http://localhost:8000/suite_30_back-loaded/page_26.html",
+    "http://localhost:8000/suite_30_back-loaded/page_27.html",
+    "http://localhost:8000/suite_30_back-loaded/page_28.html"
+  ],
+  "securityStats": {
+    "score": 0.00035499999999999996,
+    "mean": 0.00025,
+    "max": 0.0004,
+    "count": 2,
+    "raw": [
+      0.0004,
+      0.0001
+    ]
+  }
+}

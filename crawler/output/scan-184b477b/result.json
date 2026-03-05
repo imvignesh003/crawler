@@ -1,0 +1,20 @@
+{
+  "scanId": "scan-184b477b",
+  "url": "http://localhost:8000/suite_1_scattered/page_0.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T07:24:30.959Z",
+  "links": [
+    "http://localhost:8000/suite_1_scattered/page_1.html",
+    "http://localhost:8000/suite_1_scattered/page_2.html",
+    "http://localhost:8000/suite_1_scattered/page_3.html",
+    "http://localhost:8000/suite_1_scattered/page_4.html"
+  ],
+  "securityStats": {
+    "score": 0,
+    "mean": 0,
+    "max": 0,
+    "count": 0
+  }
+}

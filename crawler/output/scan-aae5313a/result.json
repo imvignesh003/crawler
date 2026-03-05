@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-aae5313a",
+  "url": "http://localhost:8000/suite_30_middle-loaded/page_19.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (74.1%)",
+  "timestamp": "2026-02-27T09:49:38.275Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.7407,
+    "mean": 0.7407,
+    "max": 0.7407,
+    "count": 1,
+    "raw": [
+      0.7407
+    ]
+  }
+}

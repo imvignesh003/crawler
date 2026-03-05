@@ -1,0 +1,20 @@
+{
+  "scanId": "scan-1985fe92",
+  "url": "http://localhost:8000/suite_1_front-loaded/page_7.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T07:10:20.621Z",
+  "links": [
+    "http://localhost:8000/suite_1_front-loaded/page_29.html",
+    "http://localhost:8000/suite_1_front-loaded/page_30.html",
+    "http://localhost:8000/suite_1_front-loaded/page_31.html",
+    "http://localhost:8000/suite_1_front-loaded/page_32.html"
+  ],
+  "securityStats": {
+    "score": 0,
+    "mean": 0,
+    "max": 0,
+    "count": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "scanId": "scan-f270efeb",
+  "url": "http://localhost:8000/suite_15_uniform/page_12.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T05:55:19.783Z",
+  "links": [
+    "http://localhost:8000/suite_15_uniform/page_49.html"
+  ],
+  "securityStats": {
+    "score": 0.000525,
+    "mean": 0.00035,
+    "max": 0.0006,
+    "count": 2,
+    "raw": [
+      0.0006,
+      0.0001
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "scanId": "scan-746aee8c",
+  "url": "http://localhost:8000/suite_35_middle-loaded/page_7.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (98.9%)",
+  "timestamp": "2026-02-27T09:55:38.914Z",
+  "links": [
+    "http://localhost:8000/suite_35_middle-loaded/page_29.html",
+    "http://localhost:8000/suite_35_middle-loaded/page_30.html",
+    "http://localhost:8000/suite_35_middle-loaded/page_31.html",
+    "http://localhost:8000/suite_35_middle-loaded/page_32.html"
+  ],
+  "securityStats": {
+    "score": 0.9893,
+    "mean": 0.9893,
+    "max": 0.9893,
+    "count": 1,
+    "raw": [
+      0.9893
+    ]
+  }
+}

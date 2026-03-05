@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-ccb90b71",
+  "url": "http://localhost:8000/suite_30_middle-loaded/page_20.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T03:32:57.489Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9841150000000001,
+    "mean": 0.97855,
+    "max": 0.9865,
+    "count": 2,
+    "raw": [
+      0.9865,
+      0.9706
+    ]
+  }
+}

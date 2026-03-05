@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-110b88d4",
+  "url": "http://localhost:8000/suite_2_middle-loaded/page_24.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T09:47:30.479Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.852295,
+    "mean": 0.50835,
+    "max": 0.9997,
+    "count": 2,
+    "raw": [
+      0.9997,
+      0.017
+    ]
+  }
+}

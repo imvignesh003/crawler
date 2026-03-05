@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-b302fc3d",
+  "url": "http://localhost:8000/suite_25_burst/page_17.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T06:06:52.041Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.00019999999999999998,
+    "mean": 0.0002,
+    "max": 0.0002,
+    "count": 1,
+    "raw": [
+      0.0002
+    ]
+  }
+}

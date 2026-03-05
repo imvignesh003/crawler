@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-431f98dd",
+  "url": "http://localhost:8000/suite_10_middle-loaded/page_29.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (72.0%)",
+  "timestamp": "2026-02-27T09:22:29.933Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.7197,
+    "mean": 0.7197,
+    "max": 0.7197,
+    "count": 1,
+    "raw": [
+      0.7197
+    ]
+  }
+}

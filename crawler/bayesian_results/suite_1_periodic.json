@@ -1,0 +1,398 @@
+{
+  "density": 1,
+  "pattern": "periodic",
+  "duration": 550505,
+  "domainAnalysis": {
+    "mean": 0.01704969999999999,
+    "stdDev": 0.11984021255537008,
+    "median": 0.00009999999999999999,
+    "mad": 0,
+    "iqr": 0,
+    "outliers": {
+      "zScore": [
+        {
+          "score": 0.8475,
+          "index": 0,
+          "z": 6.9296464207813795
+        }
+      ],
+      "mad": [],
+      "iqr": [
+        {
+          "score": 0.8475,
+          "index": 0
+        },
+        {
+          "score": 0.000185,
+          "index": 3
+        }
+      ]
+    },
+    "bayesian": {
+      "probability": 0.03562471153846157,
+      "variance": 0.0006482187069106228,
+      "stdDev": 0.02546013956973965,
+      "confidenceInterval": [
+        0,
+        0.08654499067794087
+      ],
+      "belief": {
+        "alpha": 1.8524849999999997,
+        "beta": 50.14751499999994
+      },
+      "sequence": [
+        {
+          "step": 1,
+          "url": "http://localhost:8000/suite_1_periodic/page_0.html",
+          "pageProb": 0.8475,
+          "domainProb": 0.6158333333333333,
+          "variance": 0.05914565972222222
+        },
+        {
+          "step": 2,
+          "url": "http://localhost:8000/suite_1_periodic/page_1.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.46190000000000003,
+          "variance": 0.04970967800000001
+        },
+        {
+          "step": 3,
+          "url": "http://localhost:8000/suite_1_periodic/page_2.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.36954000000000004,
+          "variance": 0.038830031400000006
+        },
+        {
+          "step": 4,
+          "url": "http://localhost:8000/suite_1_periodic/page_3.html",
+          "pageProb": 0.000185,
+          "domainProb": 0.30798083333333337,
+          "variance": 0.03044694851894842
+        },
+        {
+          "step": 5,
+          "url": "http://localhost:8000/suite_1_periodic/page_4.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.2639978571428571,
+          "variance": 0.02428787357085459
+        },
+        {
+          "step": 6,
+          "url": "http://localhost:8000/suite_1_periodic/page_5.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.23101062500000002,
+          "variance": 0.019738301793012156
+        },
+        {
+          "step": 7,
+          "url": "http://localhost:8000/suite_1_periodic/page_6.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.20535388888888886,
+          "variance": 0.016318366920709874
+        },
+        {
+          "step": 8,
+          "url": "http://localhost:8000/suite_1_periodic/page_7.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.18482849999999998,
+          "variance": 0.013696993235249994
+        },
+        {
+          "step": 9,
+          "url": "http://localhost:8000/suite_1_periodic/page_8.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.168035,
+          "variance": 0.011649936564583331
+        },
+        {
+          "step": 10,
+          "url": "http://localhost:8000/suite_1_periodic/page_9.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.15404041666666665,
+          "variance": 0.010023997438448182
+        },
+        {
+          "step": 11,
+          "url": "http://localhost:8000/suite_1_periodic/page_10.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.14219884615384615,
+          "variance": 0.008712738164740066
+        },
+        {
+          "step": 12,
+          "url": "http://localhost:8000/suite_1_periodic/page_11.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.13204892857142855,
+          "variance": 0.00764080060230442
+        },
+        {
+          "step": 13,
+          "url": "http://localhost:8000/suite_1_periodic/page_12.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.12325233333333332,
+          "variance": 0.006753824728826388
+        },
+        {
+          "step": 14,
+          "url": "http://localhost:8000/suite_1_periodic/page_13.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.11555531249999998,
+          "variance": 0.0060118989560604295
+        },
+        {
+          "step": 15,
+          "url": "http://localhost:8000/suite_1_periodic/page_14.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.10876382352941175,
+          "variance": 0.00538523634559304
+        },
+        {
+          "step": 16,
+          "url": "http://localhost:8000/suite_1_periodic/page_15.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.10272694444444445,
+          "variance": 0.004851269438397499
+        },
+        {
+          "step": 17,
+          "url": "http://localhost:8000/suite_1_periodic/page_16.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.09732552631578947,
+          "variance": 0.004392663412157202
+        },
+        {
+          "step": 18,
+          "url": "http://localhost:8000/suite_1_periodic/page_17.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.09246425,
+          "variance": 0.0039959339272351195
+        },
+        {
+          "step": 19,
+          "url": "http://localhost:8000/suite_1_periodic/page_18.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.08806595238095237,
+          "variance": 0.0036504700187358257
+        },
+        {
+          "step": 20,
+          "url": "http://localhost:8000/suite_1_periodic/page_19.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.08406749999999999,
+          "variance": 0.0033478328453804334
+        },
+        {
+          "step": 21,
+          "url": "http://localhost:8000/suite_1_periodic/page_20.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.08041673913043478,
+          "variance": 0.003081245299919265
+        },
+        {
+          "step": 22,
+          "url": "http://localhost:8000/suite_1_periodic/page_21.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.07707020833333332,
+          "variance": 0.002845215652831596
+        },
+        {
+          "step": 23,
+          "url": "http://localhost:8000/suite_1_periodic/page_22.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.07399139999999998,
+          "variance": 0.00263525664330923
+        },
+        {
+          "step": 24,
+          "url": "http://localhost:8000/suite_1_periodic/page_23.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.07114942307692307,
+          "variance": 0.0024476734323238543
+        },
+        {
+          "step": 25,
+          "url": "http://localhost:8000/suite_1_periodic/page_24.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.06851796296296295,
+          "variance": 0.0022794018469417493
+        },
+        {
+          "step": 26,
+          "url": "http://localhost:8000/suite_1_periodic/page_25.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.06607446428571427,
+          "variance": 0.0021278837743127633
+        },
+        {
+          "step": 27,
+          "url": "http://localhost:8000/suite_1_periodic/page_26.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.06379948275862068,
+          "variance": 0.0019909702919451047
+        },
+        {
+          "step": 28,
+          "url": "http://localhost:8000/suite_1_periodic/page_27.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.06167616666666666,
+          "variance": 0.0018668457139345875
+        },
+        {
+          "step": 29,
+          "url": "http://localhost:8000/suite_1_periodic/page_28.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.05968983870967741,
+          "variance": 0.0017539675582653159
+        },
+        {
+          "step": 30,
+          "url": "http://localhost:8000/suite_1_periodic/page_29.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.057827656249999984,
+          "variance": 0.0016510187400797518
+        },
+        {
+          "step": 31,
+          "url": "http://localhost:8000/suite_1_periodic/page_30.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.05607833333333332,
+          "variance": 0.0015568692312908489
+        },
+        {
+          "step": 32,
+          "url": "http://localhost:8000/suite_1_periodic/page_31.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.05443191176470588,
+          "variance": 0.001470545107038433
+        },
+        {
+          "step": 33,
+          "url": "http://localhost:8000/suite_1_periodic/page_32.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.05287957142857143,
+          "variance": 0.0013912033987250566
+        },
+        {
+          "step": 34,
+          "url": "http://localhost:8000/suite_1_periodic/page_33.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.05141347222222223,
+          "variance": 0.0013181115431426223
+        },
+        {
+          "step": 35,
+          "url": "http://localhost:8000/suite_1_periodic/page_34.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.05002662162162163,
+          "variance": 0.001250630493440756
+        },
+        {
+          "step": 36,
+          "url": "http://localhost:8000/suite_1_periodic/page_35.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.04871276315789475,
+          "variance": 0.001188200765728657
+        },
+        {
+          "step": 37,
+          "url": "http://localhost:8000/suite_1_periodic/page_36.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.04746628205128207,
+          "variance": 0.0011303308529877554
+        },
+        {
+          "step": 38,
+          "url": "http://localhost:8000/suite_1_periodic/page_37.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.04628212500000002,
+          "variance": 0.0010765875586703517
+        },
+        {
+          "step": 39,
+          "url": "http://localhost:8000/suite_1_periodic/page_38.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.04515573170731709,
+          "variance": 0.0010265878952689027
+        },
+        {
+          "step": 40,
+          "url": "http://localhost:8000/suite_1_periodic/page_39.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.044082976190476214,
+          "variance": 0.000979992265131771
+        },
+        {
+          "step": 41,
+          "url": "http://localhost:8000/suite_1_periodic/page_40.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.04306011627906979,
+          "variance": 0.0009364986969341546
+        },
+        {
+          "step": 42,
+          "url": "http://localhost:8000/suite_1_periodic/page_41.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.042083750000000024,
+          "variance": 0.0008958379552430567
+        },
+        {
+          "step": 43,
+          "url": "http://localhost:8000/suite_1_periodic/page_42.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.04115077777777781,
+          "variance": 0.0008577693753491692
+        },
+        {
+          "step": 44,
+          "url": "http://localhost:8000/suite_1_periodic/page_43.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.04025836956521742,
+          "variance": 0.0008220773030886769
+        },
+        {
+          "step": 45,
+          "url": "http://localhost:8000/suite_1_periodic/page_44.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.039403936170212796,
+          "variance": 0.0007885680413438881
+        },
+        {
+          "step": 46,
+          "url": "http://localhost:8000/suite_1_periodic/page_45.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.038585104166666696,
+          "variance": 0.0007570672225125349
+        },
+        {
+          "step": 47,
+          "url": "http://localhost:8000/suite_1_periodic/page_46.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.037799693877551055,
+          "variance": 0.0007274175404062904
+        },
+        {
+          "step": 48,
+          "url": "http://localhost:8000/suite_1_periodic/page_47.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.03704570000000003,
+          "variance": 0.0006994767865001973
+        },
+        {
+          "step": 49,
+          "url": "http://localhost:8000/suite_1_periodic/page_48.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.03632127450980396,
+          "variance": 0.0006731161447651436
+        },
+        {
+          "step": 50,
+          "url": "http://localhost:8000/suite_1_periodic/page_49.html",
+          "pageProb": 0.00009999999999999999,
+          "domainProb": 0.03562471153846157,
+          "variance": 0.0006482187069106228
+        }
+      ]
+    }
+  },
+  "timestamp": "2026-03-01T09:05:46.603Z"
+}

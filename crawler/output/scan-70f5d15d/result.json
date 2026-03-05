@@ -1,0 +1,21 @@
+{
+  "scanId": "scan-70f5d15d",
+  "url": "http://localhost:8000/suite_45_front-loaded/page_12.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T05:48:30.713Z",
+  "links": [
+    "http://localhost:8000/suite_45_front-loaded/page_49.html"
+  ],
+  "securityStats": {
+    "score": 0.9949649999999999,
+    "mean": 0.9834499999999999,
+    "max": 0.9999,
+    "count": 2,
+    "raw": [
+      0.9999,
+      0.967
+    ]
+  }
+}

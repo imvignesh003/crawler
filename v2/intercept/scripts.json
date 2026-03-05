@@ -1,0 +1,80 @@
+[
+  {
+    "scanId": "scan-1770293835579",
+    "timestamp": "2026-02-05T12:17:21.250Z",
+    "scriptId": "5",
+    "url": "pptr:internal",
+    "startLine": 0,
+    "startColumn": 0,
+    "endLine": 0,
+    "endColumn": 27,
+    "executionContextId": 4,
+    "hash": "ee9da969a7a2f2f13930e866b09a9fea9529059d805e93b5fd6728463b0b8212",
+    "length": 27
+  },
+  {
+    "scanId": "scan-1770293835579",
+    "timestamp": "2026-02-05T12:17:21.250Z",
+    "scriptId": "6",
+    "url": "",
+    "startLine": 0,
+    "startColumn": 0,
+    "endLine": 269,
+    "endColumn": 6,
+    "executionContextId": 3,
+    "hash": "9c1f0d19930f8f1cc16172074c8ac043da38fb2dda117de361afbf702b034072",
+    "length": 8427
+  },
+  {
+    "scanId": "scan-1770293835579",
+    "timestamp": "2026-02-05T12:17:21.252Z",
+    "scriptId": "7",
+    "url": "https://www.wikipedia.org/",
+    "startLine": 6,
+    "startColumn": 8,
+    "endLine": 21,
+    "endColumn": 0,
+    "executionContextId": 3,
+    "hash": "9e98f4b7c10ed7761ac0a45a89021bd59c63cc53e32beb9dfcc088e042f1a3f6",
+    "length": 776
+  },
+  {
+    "scanId": "scan-1770293835579",
+    "timestamp": "2026-02-05T12:17:21.583Z",
+    "scriptId": "8",
+    "url": "https://www.wikipedia.org/",
+    "startLine": 1056,
+    "startColumn": 8,
+    "endLine": 1088,
+    "endColumn": 0,
+    "executionContextId": 3,
+    "hash": "70e5139c0496c31e891162b71fd87e8e73dacf5d49f496297f01f34608f1d922",
+    "length": 1552
+  },
+  {
+    "scanId": "scan-1770293835579",
+    "timestamp": "2026-02-05T12:17:21.659Z",
+    "scriptId": "10",
+    "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/js/index-30c5535b23.js",
+    "startLine": 0,
+    "startColumn": 0,
+    "endLine": 0,
+    "endColumn": 30430,
+    "executionContextId": 3,
+    "hash": "4b96c4290b39567abd2f9af7c54e6614dba9facabfa39a3413b1565c6d7d7837",
+    "length": 30430
+  },
+  {
+    "scanId": "scan-1770293835579",
+    "timestamp": "2026-02-05T12:17:21.671Z",
+    "scriptId": "9",
+    "url": "https://www.wikipedia.org/portal/wikipedia.org/assets/js/gt-ie9-507b16b6be.js",
+    "startLine": 0,
+    "startColumn": 0,
+    "endLine": 0,
+    "endColumn": 580,
+    "executionContextId": 3,
+    "hash": "b6095c067391ecb2841c3bdb11534507ed219c958bba2a20720ae876b6f2cb31",
+    "length": 580
+  }
+]

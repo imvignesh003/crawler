@@ -1,0 +1,20 @@
+{
+  "scanId": "scan-df472991",
+  "url": "http://localhost:8000/suite_15_burst/page_12.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T05:57:19.594Z",
+  "links": [
+    "http://localhost:8000/suite_15_burst/page_49.html"
+  ],
+  "securityStats": {
+    "score": 0.9991999999999999,
+    "mean": 0.9992,
+    "max": 0.9992,
+    "count": 1,
+    "raw": [
+      0.9992
+    ]
+  }
+}

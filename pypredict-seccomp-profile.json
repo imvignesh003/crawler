@@ -1,0 +1,58 @@
+{
+  "defaultAction": "SCMP_ACT_ERRNO",
+  "archMap": [
+    {
+      "architecture": "SCMP_ARCH_X86_64",
+      "subArchitectures": [
+        "SCMP_ARCH_X86",
+        "SCMP_ARCH_X32"
+      ]
+    }
+  ],
+  "syscalls": [
+    {
+      "names": [
+        "brk",
+        "clock_nanosleep",
+        "clone",
+        "close",
+        "epoll_ctl",
+        "epoll_wait",
+        "exit",
+        "exit_group",
+        "futex",
+        "getpeername",
+        "getpid",
+        "getsockname",
+        "gettid",
+        "htons",
+        "inet_addr",
+        "ioctl",
+        "madvise",
+        "mmap",
+        "mprotect",
+        "munmap",
+        "openat",
+        "read",
+        "recvfrom",
+        "restart_syscall",
+        "rseq",
+        "rt_sigaction",
+        "rt_sigprocmask",
+        "rt_sigreturn",
+        "sched_getaffinity",
+        "sched_getparam",
+        "sched_getscheduler",
+        "sendto",
+        "set_robust_list",
+        "setsockopt",
+        "sysinfo",
+        "tgkill",
+        "uname",
+        "unlink",
+        "write"
+      ],
+      "action": "SCMP_ACT_ALLOW"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-fb618528",
+  "url": "http://localhost:8000/suite_25_back-loaded/page_40.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T09:39:05.051Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.1248,
+    "mean": 0.1248,
+    "max": 0.1248,
+    "count": 1,
+    "raw": [
+      0.1248
+    ]
+  }
+}

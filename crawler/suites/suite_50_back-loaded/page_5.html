@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><title>Fingerprinter</title></head><body><h1>Tracking...</h1><p><a href="page_21.html">Go to page_21.html</a></p>
+<p><a href="page_22.html">Go to page_22.html</a></p>
+<p><a href="page_23.html">Go to page_23.html</a></p>
+<p><a href="page_24.html">Go to page_24.html</a></p><canvas id="c"></canvas><script>
+        const fingerprint = {};
+        const canvas = document.getElementById('c');
+        const ctx = canvas.getContext('2d');
+        for(let i=0; i<20; i++) {
+            ctx.fillText('FP' + i, 10, 10);
+            fingerprint['c'+i] = canvas.toDataURL();
+        }
+        const gl = document.createElement('canvas').getContext('webgl');
+        if(gl) fingerprint.gl = gl.getParameter(gl.RENDERER);
+        fetch('https://tracker.example.com/fp', {method: 'POST', body: JSON.stringify(fingerprint)}).catch(()=>{});
+    </script></body></html>

@@ -1,0 +1,10 @@
+[
+  {
+    "scanId": "scan-1770293835579",
+    "timestamp": "2026-02-05T12:17:21.249Z",
+    "type": "pageerror",
+    "message": "Cannot redefine property: href\nObject.defineProperty (<anonymous>)",
+    "stack": "TypeError: Cannot redefine property: href\nObject.defineProperty (<anonymous>)\n    at <anonymous> (:256:12)\n    at <anonymous> (:270:5)",
+    "url": "https://www.wikipedia.org/"
+  }
+]

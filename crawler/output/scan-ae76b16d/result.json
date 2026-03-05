@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-ae76b16d",
+  "url": "http://localhost:8000/suite_20_back-loaded/page_32.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (98.5%)",
+  "timestamp": "2026-02-27T11:15:10.849Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9846999999999999,
+    "mean": 0.9847,
+    "max": 0.9847,
+    "count": 1,
+    "raw": [
+      0.9847
+    ]
+  }
+}

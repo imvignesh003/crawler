@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-333b3070",
+  "url": "http://localhost:8000/suite_40_burst/page_30.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T06:23:17.948Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.7265999999999999,
+    "mean": 0.7266,
+    "max": 0.7266,
+    "count": 1,
+    "raw": [
+      0.7266
+    ]
+  }
+}

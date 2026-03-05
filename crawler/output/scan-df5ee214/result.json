@@ -1,0 +1,18 @@
+{
+  "scanId": "scan-df5ee214",
+  "url": "http://localhost:8000/suite_5_middle-loaded/page_23.html",
+  "success": true,
+  "killed": true,
+  "killReason": "High-probability malware detected (87.5%)",
+  "timestamp": "2026-02-27T09:17:38.768Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.8751,
+    "mean": 0.8751,
+    "max": 0.8751,
+    "count": 1,
+    "raw": [
+      0.8751
+    ]
+  }
+}

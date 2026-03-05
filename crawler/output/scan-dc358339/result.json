@@ -1,0 +1,20 @@
+{
+  "scanId": "scan-dc358339",
+  "url": "http://localhost:8000/suite_2_uniform/page_2.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-02-27T07:12:06.576Z",
+  "links": [
+    "http://localhost:8000/suite_2_uniform/page_9.html",
+    "http://localhost:8000/suite_2_uniform/page_10.html",
+    "http://localhost:8000/suite_2_uniform/page_11.html",
+    "http://localhost:8000/suite_2_uniform/page_12.html"
+  ],
+  "securityStats": {
+    "score": 0,
+    "mean": 0,
+    "max": 0,
+    "count": 0
+  }
+}

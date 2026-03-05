@@ -1,0 +1,409 @@
+{
+  "title": "Quantum superposition",
+  "intro": [
+    "Quantum superposition is a fundamental principle of quantum mechanics that states that linear combinations of solutions to the Schrödinger equation are also solutions of the Schrödinger equation. This follows from the fact that the Schrödinger equation is a linear differential equation in time and position. More precisely, the state of a system is given by a linear combination of all the eigenfunctions of the Schrödinger equation governing that system.",
+    "An example is a qubit used in quantum information processing. A qubit state is most generally a superposition of the basis states \n|\n0\n⟩\n and \n|\n1\n⟩\n:",
+    "where \n|\nΨ\n⟩\n is the quantum state of the qubit, and \n|\n0\n⟩\n, \n|\n1\n⟩\n denote particular solutions to the Schrödinger equation in Dirac notation weighted by the two probability amplitudes \n𝑐\n0\n and \n𝑐\n1\n that both are complex numbers. Here \n|\n0\n⟩\n corresponds to the classical 0 bit, and \n|\n1\n⟩\n to the classical 1 bit. The probabilities of measuring the system in the \n|\n0\n⟩\n or \n|\n1\n⟩\n state are given by \n|\n𝑐\n0\n|\n2\n and \n|\n𝑐\n1\n|\n2\n respectively (see the Born rule). Before the measurement occurs the qubit is in a superposition of both states.",
+    "The interference fringes in the double-slit experiment provide another example of the superposition principle.",
+    "The theory of quantum mechanics postulates that a wave equation completely determines the state of a quantum system at all times. Furthermore, this differential equation is restricted to be linear and homogeneous. These conditions mean that for any two solutions of the wave equation, \nΨ\n1\n and \nΨ\n2\n, a linear combination of those solutions also solve the wave equation: \nΨ\n=\n𝑐\n1\nΨ\n1\n+\n𝑐\n2\nΨ\n2\n for arbitrary complex coefficients \n𝑐\n1\n and \n𝑐\n2\n.[1]: 61  If the wave equation has more than two solutions, combinations of all such solutions are again valid solutions.",
+    "The quantum wave equation can be solved using functions of position, \nΨ\n(\n𝑟\n→\n)\n, or using functions of momentum, \nΦ\n(\n𝑝\n→\n)\n and consequently the superposition of momentum functions are also solutions: \nΦ\n(\n𝑝\n→\n)\n=\n𝑑\n1\nΦ\n1\n(\n𝑝\n→\n)\n+\n𝑑\n2\nΦ\n2\n(\n𝑝\n→\n)\n The position and momentum solutions are related by a linear transformation, a Fourier transformation. This transformation is itself a quantum superposition and every position wave function can be represented as a superposition of momentum wave functions and vice versa. These superpositions involve an infinite number of component waves.[1]: 244",
+    "Other transformations express a quantum solution as a superposition of eigenvectors, each corresponding to a possible result of a measurement on the quantum system. An eigenvector \n𝜓\n𝑖\n for a mathematical operator, \n𝐴\n^\n, has the equation \n𝐴\n^\n𝜓\n𝑖\n=\n𝜆\n𝑖\n𝜓\n𝑖\n where \n𝜆\n𝑖\n is one possible measured quantum value for the observable \n𝐴\n. A superposition of these eigenvectors can represent any solution: \nΨ\n=\n∑\n𝑛\n𝑎\n𝑖\n𝜓\n𝑖\n.\n The states like \n𝜓\n𝑖\n are called basis states.",
+    "Important mathematical operations on quantum system solutions can be performed using only the coefficients of the superposition, suppressing the details of the superposed functions. This leads to quantum systems expressed in the Dirac bra-ket notation:[1]: 245  \n|\n𝑣\n⟩\n=\n𝑑\n1\n|\n1\n⟩\n+\n𝑑\n2\n|\n2\n⟩\n This approach is especially effective for systems like quantum spin with no classical coordinate analog. Such shorthand notation is very common in textbooks and papers on quantum mechanics, and superposition of basis states is a fundamental tool in quantum mechanics.",
+    "Paul Dirac described the superposition principle as follows:",
+    "Anton Zeilinger, referring to the prototypical example of the double-slit experiment, has elaborated regarding the creation and destruction of quantum superposition:",
+    "Any quantum state can be expanded as a sum or superposition of the eigenstates of an Hermitian operator, like the Hamiltonian, because the eigenstates form a complete basis:",
+    "where \n|\n𝑛\n⟩\n are the energy eigenstates of the Hamiltonian. For continuous variables like position eigenstates, \n|\n𝑥\n⟩\n:",
+    "where \n𝜙\n𝛼\n(\n𝑥\n)\n=\n⟨\n𝑥\n|\n𝛼\n⟩\n is the projection of the state into the \n|\n𝑥\n⟩\n basis and is called the wave function of the particle. In both instances we notice that \n|\n𝛼\n⟩\n can be expanded as a superposition of an infinite number of basis states.",
+    "Given the Schrödinger equation",
+    "where \n|\n𝑛\n⟩\n indexes the set of eigenstates of the Hamiltonian with energy eigenvalues \n𝐸\n𝑛\n,\n we see immediately that",
+    "where",
+    "is a solution of the Schrödinger equation but is not generally an eigenstate because \n𝐸\n𝑛\n and \n𝐸\n𝑛\n′\n are not generally equal. We say that \n|\nΨ\n⟩\n is made up of a superposition of energy eigenstates. Now consider the more concrete case of an electron that has either spin up or down. We now index the eigenstates with the spinors in the \n𝑧\n^\n basis:",
+    "where \n|\n↑\n⟩\n and \n|\n↓\n⟩\n denote spin-up and spin-down states respectively. As previously discussed, the magnitudes of the complex coefficients give the probability of finding the electron in either definite spin state:",
+    "where the probability of finding the particle with either spin up or down is normalized to 1. Notice that \n𝑐\n1\n and \n𝑐\n2\n are complex numbers, so that",
+    "is an example of an allowed state. We now get",
+    "If we consider a qubit with both position and spin, the state is a superposition of all possibilities for both:",
+    "where we have a general state \nΨ\n is the sum of the tensor products of the position space wave functions and spinors.",
+    "Successful experiments involving superpositions of relatively large (by the standards of quantum physics) objects have been performed.",
+    "In quantum computers, a qubit is the analog of the classical information bit, but rather than having one of two distinct values, qubits are a superposition of two values.[11]: 13  Controlling this superposition qubits is a central challenge in quantum computation. The superposition needs to be robust to unintended interactions and yet interaction are needed for computing with qubits. Qubit systems like nuclear spins with small coupling strength are robust to outside disturbances but the same small coupling makes it difficult to readout results.[11]: 278"
+  ],
+  "headers": [
+    {
+      "level": "H2",
+      "text": ""
+    },
+    {
+      "level": "H2",
+      "text": "Wave postulate"
+    },
+    {
+      "level": "H2",
+      "text": "Transformation"
+    },
+    {
+      "level": "H2",
+      "text": "Generalization to basis states"
+    },
+    {
+      "level": "H2",
+      "text": "Compact notation for superpositions"
+    },
+    {
+      "level": "H2",
+      "text": "Consequences"
+    },
+    {
+      "level": "H2",
+      "text": "Theory"
+    },
+    {
+      "level": "H3",
+      "text": "General formalism"
+    },
+    {
+      "level": "H3",
+      "text": "Example"
+    },
+    {
+      "level": "H2",
+      "text": "Experiments"
+    },
+    {
+      "level": "H2",
+      "text": "In quantum computers"
+    },
+    {
+      "level": "H2",
+      "text": "See also"
+    },
+    {
+      "level": "H2",
+      "text": "References"
+    },
+    {
+      "level": "H2",
+      "text": "Further reading"
+    }
+  ],
+  "toc": [],
+  "images": [
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/1799e4a910c7d26396922a20ef5ceec25ca1871c",
+      "alt": "{\\displaystyle i\\hbar {\\frac {d}{dt}}|\\Psi \\rangle ={\\hat {H}}|\\Psi \\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/ed066a3ad158da0ad6d6a421a606b1c8a35eb95b",
+      "alt": "{\\displaystyle |0\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/2f53021ca18e77477ee5bd3c1523e5830189ec5c",
+      "alt": "{\\displaystyle |1\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/f10213c27e86b15bff8015bd81b1d5983d14c5a4",
+      "alt": "{\\displaystyle |\\Psi \\rangle =c_{0}|0\\rangle +c_{1}|1\\rangle ,}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/6e77f6b1e903837c5765c9683da41dd93199621c",
+      "alt": "{\\displaystyle |\\Psi \\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/ed066a3ad158da0ad6d6a421a606b1c8a35eb95b",
+      "alt": "{\\displaystyle |0\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/2f53021ca18e77477ee5bd3c1523e5830189ec5c",
+      "alt": "{\\displaystyle |1\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/1882ba8f1dc60f0c68a642abb5af093c73910921",
+      "alt": "{\\displaystyle c_{0}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/77b7dc6d279091d354e0b90889b463bfa7eb7247",
+      "alt": "{\\displaystyle c_{1}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/ed066a3ad158da0ad6d6a421a606b1c8a35eb95b",
+      "alt": "{\\displaystyle |0\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/2f53021ca18e77477ee5bd3c1523e5830189ec5c",
+      "alt": "{\\displaystyle |1\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/ed066a3ad158da0ad6d6a421a606b1c8a35eb95b",
+      "alt": "{\\displaystyle |0\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/2f53021ca18e77477ee5bd3c1523e5830189ec5c",
+      "alt": "{\\displaystyle |1\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/8529f071ccb861751297a04659e8dbddca09bad8",
+      "alt": "{\\displaystyle |c_{0}|^{2}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/a9c67c5c8bf07a77edd704f880a64a35b8d9f1c5",
+      "alt": "{\\displaystyle |c_{1}|^{2}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/ddcd58cf9c1c4dd1eb32a29c1e3abf425ec72600",
+      "alt": "{\\displaystyle \\Psi _{1}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/1125553c0a026635c63ab2ad542b43174aca9bbe",
+      "alt": "{\\displaystyle \\Psi _{2}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/f6823dfb8e3163bbbfd61bd2d925ce8d6fdac949",
+      "alt": "{\\displaystyle \\Psi =c_{1}\\Psi _{1}+c_{2}\\Psi _{2}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/77b7dc6d279091d354e0b90889b463bfa7eb7247",
+      "alt": "{\\displaystyle c_{1}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/0b30ba1b247fb8d334580cec68561e749d24aff2",
+      "alt": "{\\displaystyle c_{2}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/860ed8dcca03bb55dda0fe92c92a079038be797b",
+      "alt": "{\\displaystyle \\Psi ({\\vec {r}})}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/96584b5a2ed608930bfa349e822c564a5298250d",
+      "alt": "{\\displaystyle \\Phi ({\\vec {p}})}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/f72ca07aa31123cf18829faed1ebb4abeb3a5120",
+      "alt": "{\\displaystyle \\Phi ({\\vec {p}})=d_{1}\\Phi _{1}({\\vec {p}})+d_{2}\\Phi _{2}({\\vec {p}})}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/3e709a809cfd3cfbb647fe22c8d1f81573f4c7ae",
+      "alt": "{\\displaystyle \\psi _{i}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/f595a6c73d1183d6a1b2ac21fe47ac28c1483821",
+      "alt": "{\\displaystyle {\\hat {A}}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/4f7c7cfad33ac61dd3bcde805172bb9897ac0dfe",
+      "alt": "{\\displaystyle {\\hat {A}}\\psi _{i}=\\lambda _{i}\\psi _{i}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/72fde940918edf84caf3d406cc7d31949166820f",
+      "alt": "{\\displaystyle \\lambda _{i}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/7daff47fa58cdfd29dc333def748ff5fa4c923e3",
+      "alt": "{\\displaystyle A}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/da5aeb99c104b07a8842ea74cc61a45a859aa2a3",
+      "alt": "{\\displaystyle \\Psi =\\sum _{n}a_{i}\\psi _{i}.}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/3e709a809cfd3cfbb647fe22c8d1f81573f4c7ae",
+      "alt": "{\\displaystyle \\psi _{i}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/acc7ac146085e844fd0f2988bed9f23c30af497a",
+      "alt": "{\\displaystyle |v\\rangle =d_{1}|1\\rangle +d_{2}|2\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/df393c7be36c417cc59f5a1a605aea04beef2e7b",
+      "alt": "{\\displaystyle |\\alpha \\rangle =\\sum _{n}c_{n}|n\\rangle ,}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/89c45bda6ac852da785c06476f2d3e3b6cba812a",
+      "alt": "{\\displaystyle |n\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/48004887d8f9dfc489bd2bc793780b7f1d8039ad",
+      "alt": "{\\displaystyle |x\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/9495e664ba18698edce2bfcc82c345de5ceaf6c6",
+      "alt": "{\\displaystyle |\\alpha \\rangle =\\int dx'|x'\\rangle \\langle x'|\\alpha \\rangle ,}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/2ef30d5158d3fe8417e7fe37540e5370e46d9887",
+      "alt": "{\\displaystyle \\phi _{\\alpha }(x)=\\langle x|\\alpha \\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/48004887d8f9dfc489bd2bc793780b7f1d8039ad",
+      "alt": "{\\displaystyle |x\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/f42032e642ee1c9d27adb318d34c7cc85f7a95d5",
+      "alt": "{\\displaystyle |\\alpha \\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/8a6afb6d354132f7d244ee60cf28e4608aa6e922",
+      "alt": "{\\displaystyle {\\hat {H}}|n\\rangle =E_{n}|n\\rangle ,}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/89c45bda6ac852da785c06476f2d3e3b6cba812a",
+      "alt": "{\\displaystyle |n\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/578d4bb07de7b29269be95abb6a214848c09aea7",
+      "alt": "{\\displaystyle E_{n},}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/806bff6ca40452045baac80fd266eb3c453e7340",
+      "alt": "{\\displaystyle {\\hat {H}}{\\big (}|n\\rangle +|n'\\rangle {\\big )}=E_{n}|n\\rangle +E_{n'}|n'\\rangle ,}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/99dd060b4c8a46870132855acbe5a64eefdf0ea3",
+      "alt": "{\\displaystyle |\\Psi \\rangle =|n\\rangle +|n'\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/ad6b82f2a00af6c9efd4c16d4e99329605645c0c",
+      "alt": "{\\displaystyle E_{n}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/9d618f0a54e5627c8baa3cfb77b3e2dfac8f31bc",
+      "alt": "{\\displaystyle E_{n'}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/6e77f6b1e903837c5765c9683da41dd93199621c",
+      "alt": "{\\displaystyle |\\Psi \\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/722665b45e05afe79f4395a3de0237d8ce856273",
+      "alt": "{\\displaystyle {\\hat {z}}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/42f17d6ba89011bea1b2f5f2747b88a7482c681e",
+      "alt": "{\\displaystyle |\\Psi \\rangle =c_{1}|{\\uparrow }\\rangle +c_{2}|{\\downarrow }\\rangle ,}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/6e81fba5ac4e54a40f5b9d63e66548328b7ffb6e",
+      "alt": "{\\displaystyle |{\\uparrow }\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/622f3f29fa4b88926ffa22e3da1daa5f2893d17c",
+      "alt": "{\\displaystyle |{\\downarrow }\\rangle }",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/4e31d0a1610fddb7d86d8548a0ae43a9dff80529",
+      "alt": "{\\displaystyle P{\\big (}|{\\uparrow }\\rangle {\\big )}=|c_{1}|^{2},}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/8ad7f70c0f22f0405876a0e5c22cfdf96bcf05a9",
+      "alt": "{\\displaystyle P{\\big (}|{\\downarrow }\\rangle {\\big )}=|c_{2}|^{2},}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/5fd7a45939635ea1e22247c9c7293c938999cefe",
+      "alt": "{\\displaystyle P_{\\text{total}}=P{\\big (}|{\\uparrow }\\rangle {\\big )}+P{\\big (}|{\\downarrow }\\rangle {\\big )}=|c_{1}|^{2}+|c_{2}|^{2}=1,}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/77b7dc6d279091d354e0b90889b463bfa7eb7247",
+      "alt": "{\\displaystyle c_{1}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/0b30ba1b247fb8d334580cec68561e749d24aff2",
+      "alt": "{\\displaystyle c_{2}}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/1751456a557a43b4c870d3dd5351854eb5556233",
+      "alt": "{\\displaystyle |\\Psi \\rangle ={\\frac {3}{5}}i|{\\uparrow }\\rangle +{\\frac {4}{5}}|{\\downarrow }\\rangle .}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/eeca39a54f3fc393e54a5fdc7feeb5aeb0b527ac",
+      "alt": "{\\displaystyle P{\\big (}|{\\uparrow }\\rangle {\\big )}=\\left|{\\frac {3i}{5}}\\right|^{2}={\\frac {9}{25}},}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/863ea6a63d777554353bd1f448c5d4d989136162",
+      "alt": "{\\displaystyle P{\\big (}|{\\downarrow }\\rangle {\\big )}=\\left|{\\frac {4}{5}}\\right|^{2}={\\frac {16}{25}},}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/845feda8d1aa925d760f2a5e4b88e350100ccfa1",
+      "alt": "{\\displaystyle P_{\\text{total}}=P{\\big (}|{\\uparrow }\\rangle {\\big )}+P{\\big (}|{\\downarrow }\\rangle {\\big )}={\\frac {9}{25}}+{\\frac {16}{25}}=1.}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/4ece787cabf4ceba45438338ca75ca96b78c13f4",
+      "alt": "{\\displaystyle \\Psi =\\psi _{+}(x)\\otimes |{\\uparrow }\\rangle +\\psi _{-}(x)\\otimes |{\\downarrow }\\rangle ,}",
+      "caption": null
+    },
+    {
+      "src": "https://wikimedia.org/api/rest_v1/media/math/render/svg/f5471531a3fe80741a839bc98d49fae862a6439a",
+      "alt": "{\\displaystyle \\Psi }",
+      "caption": null
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/en/thumb/9/96/Symbol_category_class.svg/20px-Symbol_category_class.svg.png",
+      "alt": null,
+      "caption": null
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png",
+      "alt": "Edit this at Wikidata",
+      "caption": null
+    }
+  ],
+  "metadata": {
+    "url": "https://en.wikipedia.org/wiki/Quantum_superposition",
+    "lastModified": "This page was last edited on 3 December 2025, at 05:03 (UTC)."
+  }
+}

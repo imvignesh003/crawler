@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-fe2f594b",
+  "url": "http://localhost:8000/suite_50_uniform/page_28.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-02T07:01:27.740Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.84815,
+    "mean": 0.5006,
+    "max": 0.9971,
+    "count": 2,
+    "raw": [
+      0.9971,
+      0.0041
+    ]
+  }
+}

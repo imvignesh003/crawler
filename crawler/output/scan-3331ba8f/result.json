@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-3331ba8f",
+  "url": "http://localhost:8000/suite_15_periodic/page_30.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T12:56:12.088Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.989955,
+    "mean": 0.98845,
+    "max": 0.9906,
+    "count": 2,
+    "raw": [
+      0.9863,
+      0.9906
+    ]
+  }
+}

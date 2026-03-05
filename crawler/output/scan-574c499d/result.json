@@ -1,0 +1,19 @@
+{
+  "scanId": "scan-574c499d",
+  "url": "http://localhost:8000/suite_10_uniform/page_25.html",
+  "success": true,
+  "killed": false,
+  "killReason": "",
+  "timestamp": "2026-03-01T11:30:20.705Z",
+  "links": [],
+  "securityStats": {
+    "score": 0.9944999999999999,
+    "mean": 0.9819,
+    "max": 0.9999,
+    "count": 2,
+    "raw": [
+      0.9999,
+      0.9639
+    ]
+  }
+}
